@@ -1,0 +1,13 @@
+# build output
+build/
+dist/
+*.zip
+
+# macOS
+.DS_Store
+._*
+
+# Xcode / SwiftPM, in case someone opens the sources there
+*.xcodeproj/xcuserdata/
+.swiftpm/
+.build/
